@@ -16,7 +16,7 @@ Add to your `.claude/settings.json`:
 ```json
 {
   "skills": [
-    "https://github.com/dinhnhat0401/agent-skills/tree/main/swift-dev"
+    "https://github.com/dinhnhat0401/agent-skills/tree/trunk/swift-dev"
   ]
 }
 ```
